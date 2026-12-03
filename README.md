@@ -66,14 +66,20 @@ expected returns it is given: with estimates from past data it does not beat sim
 the paper's strong result rests on the simulation handing it the true expected returns.
 
     pip install -r requirements.txt
-    python -m pytest -q
-    python reproduce_paper.py
-    python download_sectors.py                  # SPY and sector ETFs -> data/
-    python tracking_test.py
-    python tracking_convex.py
+    python -m pytest -q                         # tests, no data needed
+    python reproduce_paper.py                   # simulated, no data needed
 
-`etf_goal_test.py` and `goal_test.py` read the 49-ETF file from the futures replication project
-(`--data` points to its folder); the download script for it is `download_universe.py` there.
+    python download_universe.py                 # ETF prices from Yahoo -> data/adjclose.csv
+    python download_sectors.py                  # SPY and sector ETFs -> data/sectors_adjclose.csv
+    # US overnight rate: open https://fred.stlouisfed.org/series/DFF, choose Max,
+    # Download -> CSV, save as data/DFF.csv (FRED blocks most scripted downloads)
+
+    python etf_goal_test.py                     # allocation test
+    python goal_test.py                         # savings goal test
+    python tracking_test.py                     # index tracking
+    python tracking_convex.py                   # index tracking, proportional costs
+
+Downloaded data stays out of git (see `.gitignore`).
 
 ## Goal test: contributions and risk only (`goal_test.py`)
 
@@ -162,6 +168,17 @@ fails its pass rule: against the best simple rule at equal cost it is 25% better
 10% worse at another and level at the third, and at the cheaper settings it tracks about as well
 as the band to edge. As the theory for proportional costs says, a no-trade band that trades only
 to its edge is already close to the best one can do; the optimiser finds roughly the same thing.
+
+## Not tested: GIRL (inverse RL)
+
+The same paper also describes GIRL, the inverse direction: instead of computing the best
+decisions for given preferences, it estimates the preferences (risk aversion, goal, implied
+return views) from a record of decisions someone actually took. It needs no market edge, which
+makes it the one part of the method that the tests above do not rule out. It is not tested here
+because it needs a real decision history, such as a model portfolio's or an advisor's
+rebalancing record over several years; simulated decisions would only recover the parameters
+they were made with. A natural use would be checking whether a portfolio's actual trades match
+its stated risk profile.
 
 ## Overall
 

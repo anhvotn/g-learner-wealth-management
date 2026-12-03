@@ -100,7 +100,7 @@ def simulation():
     return goal, B, rows, level
 
 
-def history(goal_scale_B, data="../../futures-trading-agent/rl-replication/data"):
+def history(goal_scale_B, data="data"):
     px = pd.read_csv(os.path.join(data, "adjclose.csv"), parse_dates=["date"], index_col="date")[["SPY", "IEF"]].dropna()
     cash = pd.read_csv(os.path.join(data, "DFF.csv"))
     cash = pd.Series(pd.to_numeric(cash.iloc[:, 1], errors="coerce").values, index=pd.to_datetime(cash.iloc[:, 0])).dropna()

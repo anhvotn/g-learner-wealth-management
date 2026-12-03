@@ -16,7 +16,7 @@ Fixed before the first run:
   - scored on: final value against the goal, money paid in, value per dollar paid in, and the
     Sharpe ratio of quarterly returns net of new money
 
-    python etf_goal_test.py --data ../rl-replication/data
+    python etf_goal_test.py
 """
 from __future__ import annotations
 
@@ -100,7 +100,7 @@ def fixed_mix(start_i, q_ret, q_cash, contrib, weights):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default="../rl-replication/data")
+    ap.add_argument("--data", default="data")
     ap.add_argument("--out", default="outputs")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
