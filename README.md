@@ -4,7 +4,7 @@ G-Learner for goal-based wealth management, and what it does against simple rule
 
 An implementation of G-Learner from Dixon & Halperin (2020), "G-Learner and GIRL: Goal Based
 Wealth Management with Reinforcement Learning" (arXiv 2002.10990), the model taught in week 4 of
-Igor Halperin's course "Reinforcement Learning in Finance" (transcripts in the parent folder).
+Igor Halperin's course "Reinforcement Learning in Finance".
 
 The agent manages a savings plan: each quarter it decides how much new money to pay in and how
 to spread it across cash and risky assets, trading off the money paid in, the distance to a
