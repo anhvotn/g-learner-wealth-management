@@ -18,10 +18,36 @@ network: the policy is a Gaussian distribution over trades at every step.
     test_glearner.py     6 tests: reward formulas, one-step optimum, noise term, value function
                          against Monte Carlo, policy beats doing nothing and random trades
     reproduce_paper.py   the paper's simulated example (99 stocks + bond, 30 quarters)
+    download_universe.py ETF prices for the allocation and goal tests (Yahoo Finance)
+    download_sectors.py  SPY and sector ETF prices for the tracking tests (Yahoo Finance)
     etf_goal_test.py     rolling 7.5-year plans on real ETF data, estimates from past data only
+    goal_test.py         savings goal: contributions and risk only, against level plans
+    tracking_test.py     index tracking with five sector ETFs, against calendar and band rules
+    tracking_convex.py   index tracking with proportional costs: band to edge, convex optimisation
 
 Where the paper's formulas are ambiguous (the trading-cost term counted twice, the cash formula,
 a sign in the value function), `glearner.py` follows the derivation and says so at the top.
+
+## Getting the data and running
+
+The tests and the paper example need no data. The real-data tests need ETF prices from Yahoo
+Finance and the US overnight rate from FRED:
+
+    pip install -r requirements.txt
+    python -m pytest -q                         # tests, no data needed
+    python reproduce_paper.py                   # simulated, no data needed
+
+    python download_universe.py                 # ETF prices from Yahoo -> data/adjclose.csv
+    python download_sectors.py                  # SPY and sector ETFs -> data/sectors_adjclose.csv
+    # US overnight rate: open https://fred.stlouisfed.org/series/DFF, choose Max,
+    # Download -> CSV, save as data/DFF.csv (FRED blocks most scripted downloads)
+
+    python etf_goal_test.py                     # allocation test
+    python goal_test.py                         # savings goal test
+    python tracking_test.py                     # index tracking
+    python tracking_convex.py                   # index tracking, proportional costs
+
+Downloaded data stays out of git (see `.gitignore`).
 
 ## Paper example
 
@@ -64,22 +90,6 @@ The method is sound and fast (seconds for 100 assets), and it is a good way to t
 costs and risk into a contribution and trading plan. Its allocation is only as good as the
 expected returns it is given: with estimates from past data it does not beat simple mixes, and
 the paper's strong result rests on the simulation handing it the true expected returns.
-
-    pip install -r requirements.txt
-    python -m pytest -q                         # tests, no data needed
-    python reproduce_paper.py                   # simulated, no data needed
-
-    python download_universe.py                 # ETF prices from Yahoo -> data/adjclose.csv
-    python download_sectors.py                  # SPY and sector ETFs -> data/sectors_adjclose.csv
-    # US overnight rate: open https://fred.stlouisfed.org/series/DFF, choose Max,
-    # Download -> CSV, save as data/DFF.csv (FRED blocks most scripted downloads)
-
-    python etf_goal_test.py                     # allocation test
-    python goal_test.py                         # savings goal test
-    python tracking_test.py                     # index tracking
-    python tracking_convex.py                   # index tracking, proportional costs
-
-Downloaded data stays out of git (see `.gitignore`).
 
 ## Goal test: contributions and risk only (`goal_test.py`)
 
