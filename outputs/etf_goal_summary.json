@@ -1,0 +1,60 @@
+{
+  "no view": {
+    "G-Learner": {
+      "final_as_%_of_goal": 55.3,
+      "reached_90%_of_goal_%": 0.0,
+      "value_per_dollar_paid_in": 1.234,
+      "sharpe_net_of_new_money": 0.83
+    },
+    "60/40, same money": {
+      "final_as_%_of_goal": 60.7,
+      "reached_90%_of_goal_%": 0.0,
+      "value_per_dollar_paid_in": 1.354,
+      "sharpe_net_of_new_money": 1.19
+    },
+    "equal weight, same money": {
+      "final_as_%_of_goal": 56.4,
+      "reached_90%_of_goal_%": 0.0,
+      "value_per_dollar_paid_in": 1.258,
+      "sharpe_net_of_new_money": 0.83
+    },
+    "60/40, same total in level amounts": {
+      "final_as_%_of_goal": 65.1,
+      "reached_90%_of_goal_%": 0.0,
+      "value_per_dollar_paid_in": 1.451,
+      "sharpe_net_of_new_money": 1.19
+    },
+    "money paid in, mean": 19073.0,
+    "G-Learner beats 60/40 (same money), share of plans %": 8.0,
+    "G-Learner beats equal weight (same money), share of plans %": 16.0
+  },
+  "history": {
+    "G-Learner": {
+      "final_as_%_of_goal": 55.0,
+      "reached_90%_of_goal_%": 0.0,
+      "value_per_dollar_paid_in": 1.241,
+      "sharpe_net_of_new_money": 0.76
+    },
+    "60/40, same money": {
+      "final_as_%_of_goal": 60.1,
+      "reached_90%_of_goal_%": 0.0,
+      "value_per_dollar_paid_in": 1.354,
+      "sharpe_net_of_new_money": 1.19
+    },
+    "equal weight, same money": {
+      "final_as_%_of_goal": 55.8,
+      "reached_90%_of_goal_%": 0.0,
+      "value_per_dollar_paid_in": 1.258,
+      "sharpe_net_of_new_money": 0.83
+    },
+    "60/40, same total in level amounts": {
+      "final_as_%_of_goal": 64.4,
+      "reached_90%_of_goal_%": 0.0,
+      "value_per_dollar_paid_in": 1.451,
+      "sharpe_net_of_new_money": 1.19
+    },
+    "money paid in, mean": 18882.0,
+    "G-Learner beats 60/40 (same money), share of plans %": 8.0,
+    "G-Learner beats equal weight (same money), share of plans %": 35.0
+  }
+}

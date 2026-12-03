@@ -1,0 +1,32 @@
+{
+  "paper: gamma 0.95, omega 0.15": {
+    "paid_in": 19073,
+    "paid_in_first_2_years_%": 11.7,
+    "gl_%_of_goal": 55.3,
+    "m6040_%_of_goal": 60.7,
+    "eqw_%_of_goal": 56.4,
+    "lev_%_of_goal": 65.1,
+    "gl_beats_6040_%": 8,
+    "gl_beats_eqw_%": 16
+  },
+  "gamma 0.995, omega 0.15": {
+    "paid_in": 20200,
+    "paid_in_first_2_years_%": 15.4,
+    "gl_%_of_goal": 59.3,
+    "m6040_%_of_goal": 65.6,
+    "eqw_%_of_goal": 60.6,
+    "lev_%_of_goal": 68.9,
+    "gl_beats_6040_%": 5,
+    "gl_beats_eqw_%": 14
+  },
+  "gamma 0.995, omega 0.01": {
+    "paid_in": 30695,
+    "paid_in_first_2_years_%": 5.1,
+    "gl_%_of_goal": 83.9,
+    "m6040_%_of_goal": 90.7,
+    "eqw_%_of_goal": 86.2,
+    "lev_%_of_goal": 103.8,
+    "gl_beats_6040_%": 3,
+    "gl_beats_eqw_%": 3
+  }
+}

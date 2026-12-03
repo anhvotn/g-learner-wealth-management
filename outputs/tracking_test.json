@@ -1,0 +1,106 @@
+{
+  "period": [
+    "2000-01-03",
+    "2026-12-02"
+  ],
+  "methods": {
+    "monthly": {
+      "tracking_error_%": 0.2987857456869796,
+      "cost_bp_a_year": 1.9155400509726492,
+      "tracking_error_vs_spy_%": 4.6789175990171445
+    },
+    "quarterly": {
+      "tracking_error_%": 0.7027528234140431,
+      "cost_bp_a_year": 1.1488463596480252,
+      "tracking_error_vs_spy_%": 4.6908508596104825
+    },
+    "band 0.005": {
+      "tracking_error_%": 0.056009616155516306,
+      "cost_bp_a_year": 3.218836628130907,
+      "tracking_error_vs_spy_%": 4.676079251323208
+    },
+    "band 0.01": {
+      "tracking_error_%": 0.11705056484019134,
+      "cost_bp_a_year": 2.4506619996440158,
+      "tracking_error_vs_spy_%": 4.6764258097397295
+    },
+    "band 0.02": {
+      "tracking_error_%": 0.22945783046552842,
+      "cost_bp_a_year": 1.7628833176815488,
+      "tracking_error_vs_spy_%": 4.687781966092495
+    },
+    "band 0.03": {
+      "tracking_error_%": 0.32229333493801526,
+      "cost_bp_a_year": 1.415800043535209,
+      "tracking_error_vs_spy_%": 4.682169720449579
+    },
+    "band 0.05": {
+      "tracking_error_%": 0.5225339614883807,
+      "cost_bp_a_year": 1.1151974673842806,
+      "tracking_error_vs_spy_%": 4.688419532906696
+    },
+    "glearner 0.0001": {
+      "tracking_error_%": 0.06398267396529636,
+      "cost_bp_a_year": 3.526286341046243,
+      "tracking_error_vs_spy_%": 4.683138889038874
+    },
+    "glearner 0.001": {
+      "tracking_error_%": 0.14420580604438754,
+      "cost_bp_a_year": 2.447594738079781,
+      "tracking_error_vs_spy_%": 4.687989231409097
+    },
+    "glearner 0.01": {
+      "tracking_error_%": 0.2784184955438411,
+      "cost_bp_a_year": 1.579815383949028,
+      "tracking_error_vs_spy_%": 4.6937648764776245
+    },
+    "glearner 0.1": {
+      "tracking_error_%": 0.5144787950157379,
+      "cost_bp_a_year": 0.9538107614455162,
+      "tracking_error_vs_spy_%": 4.698397700852032
+    },
+    "glearner 1": {
+      "tracking_error_%": 0.8735101027520566,
+      "cost_bp_a_year": 0.5351515943243712,
+      "tracking_error_vs_spy_%": 4.696511718839733
+    }
+  },
+  "comparison": [
+    {
+      "omega": 0.0001,
+      "cost": 3.53,
+      "glearner_te": 0.064,
+      "best_simple_te_same_cost": null,
+      "improvement_%": null
+    },
+    {
+      "omega": 0.001,
+      "cost": 2.45,
+      "glearner_te": 0.144,
+      "best_simple_te_same_cost": 0.118,
+      "improvement_%": -22.5
+    },
+    {
+      "omega": 0.01,
+      "cost": 1.58,
+      "glearner_te": 0.278,
+      "best_simple_te_same_cost": 0.278,
+      "improvement_%": 0.0
+    },
+    {
+      "omega": 0.1,
+      "cost": 0.95,
+      "glearner_te": 0.514,
+      "best_simple_te_same_cost": null,
+      "improvement_%": null
+    },
+    {
+      "omega": 1.0,
+      "cost": 0.54,
+      "glearner_te": 0.874,
+      "best_simple_te_same_cost": null,
+      "improvement_%": null
+    }
+  ],
+  "pass": false
+}

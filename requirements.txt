@@ -1,0 +1,5 @@
+numpy>=1.26
+pandas>=2.1
+cvxpy>=1.4
+yfinance>=0.2
+pytest>=8.0

@@ -1,0 +1,105 @@
+{
+  "goal": 20210.26575474025,
+  "simulation": [
+    {
+      "lambda": 0.0001,
+      "paid_in": 13025,
+      "G_reach_goal_%": 0.4,
+      "level_reach_goal_%_same_money": 13.1,
+      "G_shortfall_when_missed_%": 20.2,
+      "level_shortfall_same_money_%": 20.8,
+      "paid_in_first_2_years_%": null
+    },
+    {
+      "lambda": 0.0003,
+      "paid_in": 14876,
+      "G_reach_goal_%": 3.2,
+      "level_reach_goal_%_same_money": 34.3,
+      "G_shortfall_when_missed_%": 10.7,
+      "level_shortfall_same_money_%": 15.0,
+      "paid_in_first_2_years_%": null
+    },
+    {
+      "lambda": 0.001,
+      "paid_in": 16152,
+      "G_reach_goal_%": 14.9,
+      "level_reach_goal_%_same_money": 52.0,
+      "G_shortfall_when_missed_%": 5.3,
+      "level_shortfall_same_money_%": 12.1,
+      "paid_in_first_2_years_%": null
+    },
+    {
+      "lambda": 0.003,
+      "paid_in": 16949,
+      "G_reach_goal_%": 34.3,
+      "level_reach_goal_%_same_money": 62.4,
+      "G_shortfall_when_missed_%": 2.8,
+      "level_shortfall_same_money_%": 10.9,
+      "paid_in_first_2_years_%": null
+    },
+    {
+      "lambda": 0.01,
+      "paid_in": 17674,
+      "G_reach_goal_%": 62.7,
+      "level_reach_goal_%_same_money": 71.3,
+      "G_shortfall_when_missed_%": 1.4,
+      "level_shortfall_same_money_%": 9.8,
+      "paid_in_first_2_years_%": null
+    }
+  ],
+  "difference_points": [
+    -12.7,
+    -31.099999999999998,
+    -37.1,
+    -28.1,
+    -8.599999999999994
+  ],
+  "pass": false,
+  "history": [
+    {
+      "lambda": 0.0001,
+      "plans": 37,
+      "paid_in": 12290,
+      "G_reach_goal_%": 0.0,
+      "level_reach_goal_%_same_money": 2.7,
+      "G_final_mean": 16821,
+      "level_final_mean": 18018
+    },
+    {
+      "lambda": 0.0003,
+      "plans": 37,
+      "paid_in": 13871,
+      "G_reach_goal_%": 0.0,
+      "level_reach_goal_%_same_money": 54.1,
+      "G_final_mean": 18589,
+      "level_final_mean": 20270
+    },
+    {
+      "lambda": 0.001,
+      "plans": 37,
+      "paid_in": 14990,
+      "G_reach_goal_%": 16.2,
+      "level_reach_goal_%_same_money": 81.1,
+      "G_final_mean": 19618,
+      "level_final_mean": 21864
+    },
+    {
+      "lambda": 0.003,
+      "plans": 37,
+      "paid_in": 15791,
+      "G_reach_goal_%": 64.9,
+      "level_reach_goal_%_same_money": 97.3,
+      "G_final_mean": 20115,
+      "level_final_mean": 23005
+    },
+    {
+      "lambda": 0.01,
+      "plans": 37,
+      "paid_in": 16710,
+      "G_reach_goal_%": 75.7,
+      "level_reach_goal_%_same_money": 100.0,
+      "G_final_mean": 20400,
+      "level_final_mean": 24314
+    }
+  ]
+}
